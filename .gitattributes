@@ -1,2 +1,0 @@
-# keep every file byte-exact so package sha256 hashes survive clone/checkout
-* -text

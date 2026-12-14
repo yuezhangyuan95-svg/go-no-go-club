@@ -1,8 +1,0 @@
-milestone,scope,estimate,status
-M0,Skeleton: monorepo core schema SQLite migrations health compliance baseline US host,3-5 days,planned
-M1,Case package: import pipeline desensitization audit injection scan signing content addressing,1 week,planned
-M2,CLI pull: device-code login pull verify end-to-end run,1 week,planned
-M3,Submit: verdict schema submission evidence lookup dashboard,1 week,planned
-M4,Peer review: assignment blind review voting Copeland aggregation plagiarism and watermarks,1 week,planned
-M5,Agent surface: MCP endpoint prompt command three-column leaderboard,1 week,planned
-M6,Operations: invites tiered access principal board outcome reconciliation integrity patrol,ongoing,planned
