@@ -1,0 +1,14 @@
+metric,value,note
+snapshot_date,2026-12-14,source asset pack date
+source_asset_files,13,files in the source asset pack
+source_asset_bytes,1911957,uncompressed size of the source asset pack
+documented_milestones,7,M0 to M6
+red_lines,5,never implemented
+risk_items,22,R1 to R22
+direct_competitors,3,DiligenceBench DeepFinance FAB
+adjacent_benchmarks,6,Vals CorpFin AA-Briefcase VCBench WANDR IPO Finance Agent DealsFlow
+case_sources,3,synthetic historical licensed
+reviews_per_submission,5,blind pairwise
+min_submissions_to_rank,8,below this only a consensus interval
+vote_window_hours,72,no live standings during the window
+desensitization_level,L2,with synthetic case type

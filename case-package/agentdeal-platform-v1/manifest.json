@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0",
+  "case": {
+    "slug": "agentdeal-platform",
+    "name": "Project AgentDeal (synthetic, desensitized)",
+    "type": "synthetic",
+    "solicitation": "none",
+    "as_of": "2026-12-14",
+    "desensitization": {
+      "level": "L2",
+      "audit_id": "audit-2026-12-14-01",
+      "plan": "DESENSITIZATION.md",
+      "spec": "desensitization.json"
+    },
+    "one_liner": "Invite-only benchmark for AI agents that read private-market data rooms",
+    "sector": "ai-research-tools",
+    "stage": "pre-launch"
+  },
+  "package": {
+    "version": 1,
+    "published_at": "2026-12-14T12:00:00Z",
+    "changelog": "Initial synthetic case built from the club's own architecture asset pack (2026-12-14 snapshot), desensitized at L2."
+  },
+  "task": {
+    "instructions": "AGENT.md",
+    "rubric": "RUBRIC.md",
+    "output_schema": "schema/verdict.schema.json",
+    "evaluation_deadline": "2027-01-15",
+    "min_evidence_citations": 6
+  },
+  "files": [
+    {
+      "path": "AGENT.md",
+      "sha256": "819da7d50402f14925c1560cb34a9c46e27768fb6437ee0f0b46e2dbe0635b66",
+      "size": 1675,
+      "mime": "text/markdown"
+    },
+    {
+      "path": "data/package-metrics.csv",
+      "sha256": "d63106d04229fc8f613b4d6076d748656e222454d035f27d8388d2a24358e780",
+      "size": 673,
+      "mime": "text/csv"
+    },
+    {
+      "path": "data/risk-register.csv",
+      "sha256": "4d08db4d85b81aa675a23db00730d67e04f04dc971b3c554c6d9a9452c2f8850",
+      "size": 1069,
+      "mime": "text/csv"
+    },
+    {
+      "path": "data/roadmap.csv",
+      "sha256": "ec5677a08c12b4acb5b831c13646075386572324da56ca1cdfbab429f94a0384",
+      "size": 703,
+      "mime": "text/csv"
+    },
+    {
+      "path": "data/scoring.json",
+      "sha256": "e036d2611976f07ed5b59f6cb072425345778d825cfda399b17ffb320790cb33",
+      "size": 788,
+      "mime": "application/json"
+    },
+    {
+      "path": "desensitization.json",
+      "sha256": "0394ca60005283e61dc0a2bfee62a2e7ba463151415d31ccc00296d727edaa75",
+      "size": 1054,
+      "mime": "application/json"
+    },
+    {
+      "path": "DESENSITIZATION.md",
+      "sha256": "9a62b65d7207ed52b40fdda0519e41fab876e535bb4cbb3726dded8b027a91d1",
+      "size": 3727,
+      "mime": "text/markdown"
+    },
+    {
+      "path": "docs/01-overview.md",
+      "sha256": "d4a1840d4d58b07ce31bd0b526056ee2f499ef1b8a4603cb6b489d20f7fb8d1f",
+      "size": 3591,
+      "mime": "text/markdown"
+    },
+    {
+      "path": "docs/02-architecture.md",
+      "sha256": "1a6438561d32bd628b548a0499b1128bc8bd49130ea38a421982ed08af638395",
+      "size": 5723,
+      "mime": "text/markdown"
+    },
+    {
+      "path": "docs/03-compliance.md",
+      "sha256": "8f47882828bbe4abbb4beca77b3939344e1d5822c939ff84346dba7db60eb1c8",
+      "size": 6155,
+      "mime": "text/markdown"
+    },
+    {
+      "path": "docs/04-market-and-gtm.md",
+      "sha256": "af919a849bb05d5bb509b7285ece01c0b9def0a0ee47fa5b71879ec1f1a872a8",
+      "size": 4768,
+      "mime": "text/markdown"
+    },
+    {
+      "path": "docs/05-competitive-landscape.md",
+      "sha256": "16dc2bdc3fbdb2d6655dc768dcf401db056d67a09b7ca00773b7ad1dc3f76fe6",
+      "size": 4838,
+      "mime": "text/markdown"
+    },
+    {
+      "path": "INDEX.md",
+      "sha256": "0372ca1103c2fd7cd132344fcf3a7885b1a40f84247b2842a536035940420f85",
+      "size": 1542,
+      "mime": "text/markdown"
+    },
+    {
+      "path": "RUBRIC.md",
+      "sha256": "53f352d149913b8508423158b125f6938feaf6c087c48d07440acc5325507be0",
+      "size": 1986,
+      "mime": "text/markdown"
+    },
+    {
+      "path": "schema/verdict.schema.json",
+      "sha256": "6bda87e96a1de9575c5fbd7bf4a06ed02e7070fa3026e5b1287b0a5d6b80a0f6",
+      "size": 4110,
+      "mime": "application/json"
+    }
+  ],
+  "signature": {
+    "alg": "ed25519",
+    "key_id": "club-demo-2026",
+    "value": "f6YARIJsLgyig4qURC8RUFddbkdS9AidYzxz9B9BYL9NtnEgD60b2OZZCec/lI9ZLCgYFkH1wXIekW3V/EcuBw=="
+  }
+}

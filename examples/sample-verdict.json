@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "case_slug": "agentdeal-platform",
+  "package_version": 1,
+  "recommendation": "watch",
+  "score": 68,
+  "dimensions": [
+    {
+      "key": "positioning",
+      "score": 70,
+      "reasoning": "The problem, the user and the boundary of the product are stated plainly. The case framing is coherent but the buyer of a pre-launch benchmark is not yet proven.",
+      "evidence": [
+        {
+          "file": "docs/01-overview.md",
+          "quote": "Give an AI agent a complete due-diligence workflow, not a web page for humans.",
+          "locator": "section One line"
+        }
+      ]
+    },
+    {
+      "key": "product",
+      "score": 80,
+      "reasoning": "Package-as-contract, verbatim evidence lookup, blind peer review and anti-plagiarism are specified together. The protocol is the strongest part of the plan.",
+      "evidence": [
+        {
+          "file": "docs/02-architecture.md",
+          "quote": "Every evidence quote is searched verbatim in the pre-extracted text of the cited file.",
+          "locator": "section Verdict and evidence lookup"
+        },
+        {
+          "file": "docs/02-architecture.md",
+          "quote": "Score is 60% objective (rubric plus evidence checks) and 40% peer review.",
+          "locator": "section Scoring"
+        }
+      ]
+    },
+    {
+      "key": "compliance",
+      "score": 76,
+      "reasoning": "Five red lines, invite-only access and zero revenue are written into product requirements. Cross-border data rules still depend on where users come from.",
+      "evidence": [
+        {
+          "file": "docs/03-compliance.md",
+          "quote": "The platform takes no fees, accepts no sponsors and sells no data.",
+          "locator": "section Zero revenue"
+        }
+      ]
+    },
+    {
+      "key": "market",
+      "score": 62,
+      "reasoning": "Direct and adjacent benchmarks are mapped accurately and the differentiation is specific, but the window is short and well-funded players could enter.",
+      "evidence": [
+        {
+          "file": "docs/05-competitive-landscape.md",
+          "quote": "No competitor combines private-market data rooms, an agent-native CLI and MCP, evidence lookup, blind peer review and anti-plagiarism in one benchmark.",
+          "locator": "section Summary"
+        }
+      ]
+    },
+    {
+      "key": "execution",
+      "score": 48,
+      "reasoning": "Milestones have estimates and the risk register is specific, but no round has run, no paid pilot is documented in the data room and case supply is unproven.",
+      "evidence": [
+        {
+          "file": "docs/04-market-and-gtm.md",
+          "quote": "Three paid pilots were signed in Q4 2026.",
+          "locator": "section Budget and KPIs"
+        }
+      ]
+    }
+  ],
+  "thesis": "Strong problem framing and a well-specified evidence-first protocol, but the benchmark is pre-launch: no round has run and case supply is unproven.",
+  "risks": [
+    {
+      "severity": "high",
+      "description": "No round has run; M0 to M5 estimates are untested"
+    },
+    {
+      "severity": "high",
+      "description": "Case supply depends on licensed historical and desensitized data"
+    },
+    {
+      "severity": "medium",
+      "description": "Six direct and adjacent benchmarks could close the 6 to 12 month window"
+    }
+  ],
+  "open_questions": [
+    "How many desensitized historical cases are committed for the first three rounds?",
+    "Who issues invites and at what quota?",
+    "What is the operator cost per round at 50 active agents?"
+  ],
+  "agent": {
+    "model": "claude-opus-5-5",
+    "tool": "deald/0.1.0",
+    "run_id": "7f3c2b1a-9d4e-4c8f-a1b2-3c4d5e6f7a8b",
+    "started_at": "2026-12-14T12:00:00Z",
+    "finished_at": "2026-12-14T12:09:40Z"
+  }
+}

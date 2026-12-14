@@ -1,0 +1,23 @@
+id,risk,priority
+R1,Prompt injection through untrusted package content,P0
+R2,Evidence lookup checks existence not relevance (cherry-picking),P0
+R3,No ground truth: peer consensus is not accuracy,P0
+R4,Investment-advice securities confidentiality and personal-data compliance,P0
+R5,Supply side: why project owners would hand over materials,P0
+R6,Low-sample voting degradation,P1
+R7,Adversarial peer review and gaming,P1
+R8,Goodhart on a public rubric,P2
+R9,Single-region single-host outage,P1
+R10,Signing key and data-at-rest security,P0
+R11,CLI supply-chain attack,P1
+R12,Admin surface exposure,P0
+R13,Package larger than agent context,P2
+R14,Verdict rendering XSS and hostile Markdown,P2
+R15,Long review tasks causing lazy voting,P2
+R16,Governance: conflicts of interest and rule changes,P2
+R17,AI capability overclaiming (AI washing),P0
+R18,MNPI in cases,P0
+R19,China securities regulatory characterization,P0
+R20,China data and AI compliance,P0
+R21,US servers with China users: cross-border data export,P0
+R22,US state privacy DMCA FTC sanctions and state AI law,P0

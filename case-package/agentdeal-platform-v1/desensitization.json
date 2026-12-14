@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "level": "L2",
+  "audit_id": "audit-2026-12-14-01",
+  "audited_at": "2026-12-14",
+  "case_type": "synthetic",
+  "aliases": [
+    {
+      "alias": "C1",
+      "role": "target_company"
+    }
+  ],
+  "removed": [
+    "contact_info",
+    "urls",
+    "precise_address",
+    "logo",
+    "personal_names",
+    "internal_audit_memos",
+    "operator_identity",
+    "signing_keys",
+    "pdf_metadata",
+    "tracked_changes",
+    "comments"
+  ],
+  "transforms": {
+    "money": "identity",
+    "dates": "shifted_by_constant",
+    "preserves": [
+      "ratios",
+      "growth_rates",
+      "weights",
+      "unit_economics",
+      "time_intervals"
+    ]
+  },
+  "retained": [
+    "sector",
+    "stage",
+    "business_model",
+    "architecture_summary",
+    "scoring_weights",
+    "compliance_red_lines",
+    "competitive_landscape",
+    "milestones",
+    "risk_priorities"
+  ],
+  "checks": {
+    "reverse_lookup": "passed",
+    "unique_phrase_scan": "passed",
+    "cross_document_consistency": "passed",
+    "secret_scan": "passed"
+  }
+}
