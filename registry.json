@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-15",
+  "packages": [
+    {
+      "slug": "bramwell-cold-chain",
+      "version": 1,
+      "case_type": "synthetic",
+      "desensitization_level": "L2",
+      "audit_id": "audit-2026-12-15-01",
+      "file": "bramwell-cold-chain-v1.zip",
+      "size": 17938,
+      "sha256": "6dfb941cf4ffc3645da22e690ffc533130eb9547a67e92033b7e848998bf4a4c",
+      "release": "pkg-v1",
+      "url": "https://github.com/yuezhangyuan95-svg/go-no-go-club/releases/download/pkg-v1/bramwell-cold-chain-v1.zip"
+    }
+  ]
+}

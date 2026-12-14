@@ -1,0 +1,13 @@
+{
+  "name": "deald",
+  "version": "0.3.0",
+  "description": "GO/NO-GO Club offline demo CLI: verify, pull, prompt and submit case packages.",
+  "bin": {
+    "deald": "bin/deald.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "private": true,
+  "license": "MIT"
+}

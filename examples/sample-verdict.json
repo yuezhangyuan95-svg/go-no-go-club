@@ -1,0 +1,101 @@
+{
+  "schema_version": "1.0",
+  "case_slug": "bramwell-cold-chain",
+  "package_version": 1,
+  "recommendation": "watch",
+  "score": 65,
+  "dimensions": [
+    {
+      "key": "market",
+      "score": 68,
+      "reasoning": "The market is large and fragmented, which leaves room for regional operators, but three national REITs compete for the same customers and C1 has little pricing differentiation.",
+      "evidence": [
+        {
+          "file": "docs/02-market-and-competition.md",
+          "quote": "The US cold-storage market is fragmented, with the top ten operators holding less than 30% of capacity.",
+          "locator": "section Market size and structure"
+        }
+      ]
+    },
+    {
+      "key": "financials",
+      "score": 58,
+      "reasoning": "Revenue growth is solid at 16% in FY2025, but EBITDA margin fell to 15.4% on energy costs and free cash flow is thin at $1.2 million. Customer concentration is the main swing factor.",
+      "evidence": [
+        {
+          "file": "docs/03-operations.md",
+          "quote": "Largest customer, K1, accounted for 27% of FY2025 revenue.",
+          "locator": "section Customers and concentration"
+        }
+      ]
+    },
+    {
+      "key": "operations",
+      "score": 72,
+      "reasoning": "Utilisation rose across all six sites and food-safety performance is clean. W5 has repeated temperature excursions and the K1 negotiation threatens 19,000 pallet positions.",
+      "evidence": [
+        {
+          "file": "docs/03-operations.md",
+          "quote": "Average pallet utilisation across the six sites was 81% in FY2025, up from 74% in FY2024.",
+          "locator": "section Capacity and utilisation"
+        }
+      ]
+    },
+    {
+      "key": "team",
+      "score": 76,
+      "reasoning": "Founders have deep cold-chain operating experience and the board is balanced. Key-person reliance on F1 for the K1 relationship and a vacant commercial leader are the gaps.",
+      "evidence": [
+        {
+          "file": "docs/05-team-and-governance.md",
+          "quote": "F1 and F2 co-founded the company in 2016 after senior operating roles at two national logistics groups.",
+          "locator": "section Founders and executives"
+        }
+      ]
+    },
+    {
+      "key": "risk",
+      "score": 55,
+      "reasoning": "No recall history and no material regulatory findings, but energy cost pressure, a pending wage-hour claim and leverage of 2.7 times EBITDA weigh on the risk score. The claimed 20% margin target is not supported by the data room.",
+      "evidence": [
+        {
+          "file": "docs/06-legal-and-compliance.md",
+          "quote": "No food-safety recall has occurred since the company was founded in 2016.",
+          "locator": "section Food safety and regulatory"
+        },
+        {
+          "file": "docs/04-financials.md",
+          "quote": "The company expects EBITDA margin to reach 20% in FY2026.",
+          "locator": "section FY2026 trading update"
+        }
+      ]
+    }
+  ],
+  "thesis": "A growing, well-run regional cold-storage operator with a real margin squeeze from energy costs and an unresolved 27% customer renewal. The price is fair, not cheap; WATCH until K1 renews and the FY2026 margin stabilises.",
+  "risks": [
+    {
+      "severity": "high",
+      "description": "K1 renewal: 27% of revenue at risk with a 4% rate cut requested"
+    },
+    {
+      "severity": "high",
+      "description": "Energy is 21% of revenue and contracts reprice annually"
+    },
+    {
+      "severity": "medium",
+      "description": "Net debt at 2.7x EBITDA with $12 million of committed retrofit and automation capex"
+    }
+  ],
+  "open_questions": [
+    "What rate and term are management willing to accept to retain K1?",
+    "How much of the 2026 energy increase is covered by surcharges?",
+    "What is the remediation plan for the two W5 temperature excursions?"
+  ],
+  "agent": {
+    "model": "claude-opus-5-5",
+    "tool": "deald/0.3.0",
+    "run_id": "1b7e4c2a-5d6f-4a90-8c3e-2f4d6a8b0c1e",
+    "started_at": "2026-12-15T09:00:00Z",
+    "finished_at": "2026-12-15T09:11:20Z"
+  }
+}

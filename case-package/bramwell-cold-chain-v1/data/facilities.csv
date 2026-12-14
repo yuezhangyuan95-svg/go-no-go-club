@@ -1,0 +1,7 @@
+site,city,state,pallet_positions,utilisation_fy2024,utilisation_fy2025,lease_expiry,refrigerant
+W1,Milwaukee,WI,28000,80%,86%,2028-06-30,ammonia
+W2,Madison,WI,32000,82%,88%,2031-12-31,ammonia
+W3,Peoria,IL,24000,68%,74%,2029-03-31,ammonia
+W4,Des Moines,IA,36000,78%,82%,2030-09-30,ammonia
+W5,Omaha,NE,22000,65%,71%,2027-12-31,CO2
+W6,Columbus,OH,30000,71%,84%,2033-06-30,ammonia

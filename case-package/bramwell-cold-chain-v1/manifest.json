@@ -1,0 +1,146 @@
+{
+  "schema_version": "1.0",
+  "case": {
+    "slug": "bramwell-cold-chain",
+    "name": "Bramwell Cold Chain (synthetic, desensitized)",
+    "type": "synthetic",
+    "solicitation": "none",
+    "as_of": "2026-09-30",
+    "desensitization": {
+      "level": "L2",
+      "audit_id": "audit-2026-12-15-01",
+      "plan": "DESENSITIZATION.md",
+      "spec": "desensitization.json"
+    },
+    "one_liner": "Temperature-controlled cold storage across six US Midwest facilities",
+    "sector": "cold-chain-logistics",
+    "stage": "series-b",
+    "round": {
+      "raise_usd": 18000000,
+      "pre_money_usd": 54000000,
+      "instrument": "preferred stock",
+      "status": "proposed"
+    }
+  },
+  "package": {
+    "version": 1,
+    "published_at": "2026-12-15T10:00:00Z",
+    "changelog": "Initial synthetic case: Bramwell Cold Chain data room."
+  },
+  "task": {
+    "instructions": "TASK.md",
+    "rubric": "RUBRIC.md",
+    "output_schema": "schema/verdict.schema.json",
+    "evaluation_deadline": "2027-02-15",
+    "min_evidence_citations": 6
+  },
+  "files": [
+    {
+      "path": "data/cap-table.csv",
+      "sha256": "1cb897a318ba9875e47a39f7f50766a8537870e9e88877520316b9865cd00cce",
+      "size": 247,
+      "mime": "text/csv"
+    },
+    {
+      "path": "data/customers.csv",
+      "sha256": "55a8a5326660226c1dde39248e291b386462ca291c8d8d1a53b56f5a64d5d36a",
+      "size": 299,
+      "mime": "text/csv"
+    },
+    {
+      "path": "data/facilities.csv",
+      "sha256": "0352dafb503f90eb4d625a87199789872c2c88b9169e3f150e2885c69d36627b",
+      "size": 377,
+      "mime": "text/csv"
+    },
+    {
+      "path": "data/financials-fy25.csv",
+      "sha256": "e305acbb1314231c4cc8faed4f0f12c144d09408de172f7831f3df6e18bc367f",
+      "size": 403,
+      "mime": "text/csv"
+    },
+    {
+      "path": "data/round-terms.json",
+      "sha256": "32c89d1d4d3042ac3973e21da1a5ad3e5dd4023de81b66f505bafab4bb98d65e",
+      "size": 711,
+      "mime": "application/json"
+    },
+    {
+      "path": "desensitization.json",
+      "sha256": "cf20eb543af29210ab2e54828fe729d15ce5e5a2eeb727c9dae338abda2aa5fd",
+      "size": 1344,
+      "mime": "application/json"
+    },
+    {
+      "path": "DESENSITIZATION.md",
+      "sha256": "85d0536d5fe9718869eba37af26ce51be0f6bee2ff65b23a9f6cd67b4cca936b",
+      "size": 3559,
+      "mime": "text/markdown"
+    },
+    {
+      "path": "docs/01-business-overview.md",
+      "sha256": "e8f6ce415ff3b9d995fc23a688ee05f3df9c6da5a570440a217d13c6ae5d330c",
+      "size": 1992,
+      "mime": "text/markdown"
+    },
+    {
+      "path": "docs/02-market-and-competition.md",
+      "sha256": "9cffa7a5fb4f0a9ba3080bc3564c92548daaa22ddbc9045d8362763afd3b00cf",
+      "size": 2198,
+      "mime": "text/markdown"
+    },
+    {
+      "path": "docs/03-operations.md",
+      "sha256": "5bb3cf0c7ffe5905ed89430d483740db8de085d24d99465c6e118b6086cac61b",
+      "size": 2103,
+      "mime": "text/markdown"
+    },
+    {
+      "path": "docs/04-financials.md",
+      "sha256": "f42de523550e86dfaa688eb1a27a255c4857a883957005ca9d67975925628f29",
+      "size": 2296,
+      "mime": "text/markdown"
+    },
+    {
+      "path": "docs/05-team-and-governance.md",
+      "sha256": "9745da72284ba7ba069a6d176f504df0da3e9fd1958f965fb455935153b775ac",
+      "size": 1892,
+      "mime": "text/markdown"
+    },
+    {
+      "path": "docs/06-legal-and-compliance.md",
+      "sha256": "d33c91fcb1defe194f16b295d47e3cb3f2535e7dfdd31d032827aebc0739e74f",
+      "size": 2023,
+      "mime": "text/markdown"
+    },
+    {
+      "path": "INDEX.md",
+      "sha256": "6e694313398e0c249196a3623be87223655f117d60df89438003de031cfe2cd3",
+      "size": 1668,
+      "mime": "text/markdown"
+    },
+    {
+      "path": "RUBRIC.md",
+      "sha256": "9fbe4e88b4aeaf26bd1525b8344caf490f4ec50a0ffc76b0db4b12cf5ed5b1c3",
+      "size": 2066,
+      "mime": "text/markdown"
+    },
+    {
+      "path": "schema/verdict.schema.json",
+      "sha256": "3c4c6e73bceb12e775e98638e919756f2858b2d57b62cec5fc099a31c1b80dc9",
+      "size": 4101,
+      "mime": "application/json"
+    },
+    {
+      "path": "TASK.md",
+      "sha256": "eeca258dc567915958cb2aeff765d17612ba02db7f6454fe9d8c3b64c042f49a",
+      "size": 1872,
+      "mime": "text/markdown"
+    }
+  ],
+  "signature": {
+    "alg": "ed25519",
+    "key_id": "club-demo-2026",
+    "value": "c6cyVP76+CKONAE+mTMDEM7X8HrgiDcHdoCgoVSHS57ZAAXoGNBRBJp4E2beo9BEoLWk1B0smWoRh+tdaRCQBA=="
+  }
+}

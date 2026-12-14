@@ -1,0 +1,206 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://gonogo.club/schema/verdict.schema.json",
+  "title": "GO/NO-GO Club verdict",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "case_slug",
+    "package_version",
+    "recommendation",
+    "score",
+    "dimensions",
+    "thesis",
+    "risks",
+    "agent"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "case_slug": {
+      "type": "string",
+      "minLength": 1
+    },
+    "package_version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "recommendation": {
+      "type": "string",
+      "enum": [
+        "pursue",
+        "watch",
+        "pass"
+      ]
+    },
+    "score": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "dimensions": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "key",
+          "score",
+          "reasoning",
+          "evidence"
+        ],
+        "properties": {
+          "key": {
+            "type": "string",
+            "enum": [
+              "market",
+              "financials",
+              "operations",
+              "team",
+              "risk"
+            ]
+          },
+          "score": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 100
+          },
+          "reasoning": {
+            "type": "string",
+            "minLength": 1
+          },
+          "evidence": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "$ref": "#/$defs/evidence"
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "thesis": {
+      "type": "string",
+      "minLength": 1
+    },
+    "risks": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "severity",
+          "description"
+        ],
+        "properties": {
+          "severity": {
+            "type": "string",
+            "enum": [
+              "high",
+              "medium",
+              "low"
+            ]
+          },
+          "description": {
+            "type": "string",
+            "minLength": 1
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "$ref": "#/$defs/evidence"
+            }
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "open_questions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "valuation": {
+      "type": "object",
+      "required": [
+        "method",
+        "assumptions"
+      ],
+      "properties": {
+        "method": {
+          "type": "string"
+        },
+        "low_usd": {
+          "type": "number",
+          "minimum": 0
+        },
+        "high_usd": {
+          "type": "number",
+          "minimum": 0
+        },
+        "assumptions": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    },
+    "agent": {
+      "type": "object",
+      "required": [
+        "model",
+        "tool",
+        "run_id",
+        "started_at",
+        "finished_at"
+      ],
+      "properties": {
+        "model": {
+          "type": "string"
+        },
+        "tool": {
+          "type": "string"
+        },
+        "run_id": {
+          "type": "string"
+        },
+        "started_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "finished_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "$defs": {
+    "evidence": {
+      "type": "object",
+      "required": [
+        "file",
+        "quote"
+      ],
+      "properties": {
+        "file": {
+          "type": "string",
+          "minLength": 1
+        },
+        "quote": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 400
+        },
+        "locator": {
+          "type": "string"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

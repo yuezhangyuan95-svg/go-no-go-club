@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.0",
+  "level": "L2",
+  "audit_id": "audit-2026-12-15-01",
+  "audited_at": "2026-12-15",
+  "case_type": "synthetic",
+  "aliases": [
+    {
+      "alias": "C1",
+      "role": "target_company"
+    },
+    {
+      "alias": "F1",
+      "role": "founder_ceo"
+    },
+    {
+      "alias": "F2",
+      "role": "founder_coo"
+    },
+    {
+      "alias": "F3",
+      "role": "cfo"
+    },
+    {
+      "alias": "K1",
+      "role": "largest_customer"
+    },
+    {
+      "alias": "W1",
+      "role": "facility"
+    }
+  ],
+  "removed": [
+    "contact_info",
+    "urls",
+    "precise_address",
+    "logo",
+    "personal_names",
+    "real_customer_names",
+    "operator_identity",
+    "signing_keys",
+    "pdf_metadata",
+    "tracked_changes",
+    "comments"
+  ],
+  "transforms": {
+    "money": "synthetic_values",
+    "dates": "shifted_by_constant",
+    "preserves": [
+      "ratios",
+      "growth_rates",
+      "margins",
+      "weights",
+      "time_intervals"
+    ]
+  },
+  "retained": [
+    "sector",
+    "stage",
+    "business_model",
+    "financial_metrics",
+    "customer_concentration",
+    "operations_summary",
+    "team_and_cap_table",
+    "legal_and_regulatory"
+  ],
+  "checks": {
+    "reverse_lookup": "passed",
+    "unique_phrase_scan": "passed",
+    "cross_document_consistency": "passed",
+    "secret_scan": "passed"
+  }
+}

@@ -1,0 +1,8 @@
+holder,class,shares,ownership_pct
+F1,common,2200000,22.0
+F2,common,1800000,18.0
+I2,preferred series a,2200000,22.0
+I1,preferred seed,1800000,18.0
+S1,common angel syndicate,1200000,12.0
+Option pool,options reserved,800000,8.0
+Total,,10000000,100.0

@@ -1,0 +1,29 @@
+{
+  "round": "Series B",
+  "instrument": "preferred stock",
+  "raise_usd": 18000000,
+  "pre_money_usd": 54000000,
+  "post_money_usd": 72000000,
+  "liquidation_preference": "1x non-participating",
+  "option_pool_top_up": "6% post-money",
+  "use_of_proceeds": [
+    {
+      "item": "Retrofit W3 and W5 refrigeration and controls",
+      "usd": 7000000
+    },
+    {
+      "item": "Automation at W2 and W4",
+      "usd": 5000000
+    },
+    {
+      "item": "Repay part of the term loan",
+      "usd": 3000000
+    },
+    {
+      "item": "Working capital and hiring",
+      "usd": 3000000
+    }
+  ],
+  "board_after_round": "5 seats: 2 investor directors, 2 founder directors, 1 independent",
+  "as_of": "2026-09-30"
+}
